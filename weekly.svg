@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="548" viewBox="0 0 900 548" font-family="-apple-system,Segoe UI,Microsoft YaHei,Noto Sans CJK SC,sans-serif">
+<rect width="900" height="548" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<rect width="900" height="58" rx="12" fill="#0b3d2e"/><rect y="46" width="900" height="12" fill="#0b3d2e"/>
+<text x="20" y="37" font-size="22" font-weight="700" fill="#ffffff">GitHub星数榜 · 周榜（上周）</text>
+<text x="880" y="37" font-size="13" fill="#b7e4c7" text-anchor="end">2026-12-27 · 点击看完整榜单</text>
+<text x="16" y="78" font-size="13" font-weight="600" fill="#57606a">名次</text>
+<text x="64" y="78" font-size="13" font-weight="600" fill="#57606a">项目</text>
+<text x="330" y="78" font-size="13" font-weight="600" fill="#57606a">简介</text>
+<text x="640" y="78" font-size="13" font-weight="600" fill="#57606a" text-anchor="end">单周新增</text>
+<text x="740" y="78" font-size="13" font-weight="600" fill="#57606a" text-anchor="end">当月累计</text>
+<text x="880" y="78" font-size="13" font-weight="600" fill="#57606a" text-anchor="end">总星数</text>
+<line x1="16" x2="884" y1="88" y2="88" stroke="#d0d7de"/>
+<text x="16" y="120" font-size="16" font-weight="700" fill="#b8860b">1</text>
+<text x="64" y="120" font-size="14" font-weight="600" fill="#0969da">stablyai/orca</text>
+<text x="330" y="120" font-size="13" fill="#3f4750">Orca是多智能体编排工具，可用自有订阅运行多个编…</text>
+<text x="640" y="120" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+19,413</text>
+<text x="740" y="120" font-size="14" fill="#1f2328" text-anchor="end">+67,776</text>
+<text x="880" y="120" font-size="14" fill="#1f2328" text-anchor="end">214.9k</text>
+<rect x="8" y="138" width="884" height="44" fill="#f6f8fa"/>
+<text x="16" y="164" font-size="16" font-weight="700" fill="#6e7781">2</text>
+<text x="64" y="164" font-size="14" font-weight="600" fill="#0969da">Ray-lea/Argus</text>
+<text x="330" y="164" font-size="13" fill="#3f4750">Rust构建的现代化Windows任务管理器</text>
+<text x="640" y="164" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+11,506</text>
+<text x="740" y="164" font-size="14" fill="#1f2328" text-anchor="end">+35,021</text>
+<text x="880" y="164" font-size="14" fill="#1f2328" text-anchor="end">38.4k</text>
+<text x="16" y="208" font-size="16" font-weight="700" fill="#a15c2e">3</text>
+<text x="64" y="208" font-size="14" font-weight="600" fill="#0969da">Leonxlnx/cinetic</text>
+<text x="330" y="208" font-size="13" fill="#3f4750">让编程智能体用代码生成发布影片与动效</text>
+<text x="640" y="208" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+9,306</text>
+<text x="740" y="208" font-size="14" fill="#1f2328" text-anchor="end">+11,959</text>
+<text x="880" y="208" font-size="14" fill="#1f2328" text-anchor="end">13.5k</text>
+<rect x="8" y="226" width="884" height="44" fill="#f6f8fa"/>
+<text x="16" y="252" font-size="16" font-weight="700" fill="#1f2328">4</text>
+<text x="64" y="252" font-size="14" font-weight="600" fill="#0969da">google/GNM</text>
+<text x="330" y="252" font-size="13" fill="#3f4750">参数化人体模型与感知技术开放生态</text>
+<text x="640" y="252" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+7,767</text>
+<text x="740" y="252" font-size="14" fill="#1f2328" text-anchor="end">+8,449</text>
+<text x="880" y="252" font-size="14" fill="#1f2328" text-anchor="end">10.1k</text>
+<text x="16" y="296" font-size="16" font-weight="700" fill="#1f2328">5</text>
+<text x="64" y="296" font-size="14" font-weight="600" fill="#0969da">nextlevelbuilder/ui-ux-pro-max-skill</text>
+<text x="330" y="296" font-size="13" fill="#3f4750">这是一个面向编程智能体的界面设计技能，提供专业U…</text>
+<text x="640" y="296" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+6,250</text>
+<text x="740" y="296" font-size="14" fill="#1f2328" text-anchor="end">+16,580</text>
+<text x="880" y="296" font-size="14" fill="#1f2328" text-anchor="end">172.6k</text>
+<rect x="8" y="314" width="884" height="44" fill="#f6f8fa"/>
+<text x="16" y="340" font-size="16" font-weight="700" fill="#1f2328">6</text>
+<text x="64" y="340" font-size="14" font-weight="600" fill="#0969da">kalil0321/reverse-api-engineer</text>
+<text x="330" y="340" font-size="13" fill="#3f4750">该工具能把网站逆向为带类型的接口客户端，简化程序…</text>
+<text x="640" y="340" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+4,978</text>
+<text x="740" y="340" font-size="14" fill="#1f2328" text-anchor="end">+7,730</text>
+<text x="880" y="340" font-size="14" fill="#1f2328" text-anchor="end">12.4k</text>
+<text x="16" y="384" font-size="16" font-weight="700" fill="#1f2328">7</text>
+<text x="64" y="384" font-size="14" font-weight="600" fill="#0969da">fastrepl/anarlog</text>
+<text x="330" y="384" font-size="13" fill="#3f4750">本地优先的AI会议笔记应用</text>
+<text x="640" y="384" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+4,169</text>
+<text x="740" y="384" font-size="14" fill="#1f2328" text-anchor="end">+4,629</text>
+<text x="880" y="384" font-size="14" fill="#1f2328" text-anchor="end">14.6k</text>
+<rect x="8" y="402" width="884" height="44" fill="#f6f8fa"/>
+<text x="16" y="428" font-size="16" font-weight="700" fill="#1f2328">8</text>
+<text x="64" y="428" font-size="14" font-weight="600" fill="#0969da">BitterSecurity/Decepticon</text>
+<text x="330" y="428" font-size="13" fill="#3f4750">面向红队渗透的自主黑客智能体</text>
+<text x="640" y="428" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+4,118</text>
+<text x="740" y="428" font-size="14" fill="#1f2328" text-anchor="end">+17,318</text>
+<text x="880" y="428" font-size="14" fill="#1f2328" text-anchor="end">24.2k</text>
+<text x="16" y="472" font-size="16" font-weight="700" fill="#1f2328">9</text>
+<text x="64" y="472" font-size="14" font-weight="600" fill="#0969da">google-research/harness2</text>
+<text x="330" y="472" font-size="13" fill="#3f4750">Google研究项目，暂无公开描述</text>
+<text x="640" y="472" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+3,811</text>
+<text x="740" y="472" font-size="14" fill="#1f2328" text-anchor="end">+7,508</text>
+<text x="880" y="472" font-size="14" fill="#1f2328" text-anchor="end">33.5k</text>
+<rect x="8" y="490" width="884" height="44" fill="#f6f8fa"/>
+<text x="16" y="516" font-size="16" font-weight="700" fill="#1f2328">10</text>
+<text x="64" y="516" font-size="14" font-weight="600" fill="#0969da">HKUDS/Vibe-Trading</text>
+<text x="330" y="516" font-size="13" fill="#3f4750">基于大模型的个人量化交易智能体</text>
+<text x="640" y="516" font-size="14" font-weight="600" fill="#1a7f37" text-anchor="end">+3,482</text>
+<text x="740" y="516" font-size="14" fill="#1f2328" text-anchor="end">+4,622</text>
+<text x="880" y="516" font-size="14" fill="#1f2328" text-anchor="end">43.9k</text>
+</svg>
