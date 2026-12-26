@@ -1,0 +1,2 @@
+# github-star-ranking
+**GitHub Star Ranking** — A daily-updated leaderboard of GitHub projects ranked by star count, covering daily, weekly, monthly, yearly, and all-time rankings. Clicking an entry opens a detail page that includes a tutorial video link and a brief AI-generated introduction.GitHub星数榜  — 每日更新的 GitHub 项目星数排行榜：日榜、周榜、月榜、年榜与总星数榜，榜单点击进入详情页,含教学指导视频链接和AI简介。
