@@ -2,9 +2,7 @@
 
 👉 **在线榜单：[kabilo-ai.github.io/github-star-ranking](https://kabilo-ai.github.io/github-star-ranking/)**
 
-[![日榜](daily.svg)](https://kabilo-ai.github.io/github-star-ranking/)
 
-[![周榜](weekly.svg)](https://kabilo-ai.github.io/github-star-ranking/)
 
 **GitHub Star Ranking** — A daily-updated leaderboard of GitHub projects ranked by star count, covering daily, weekly, monthly, yearly, and all-time rankings. Clicking an entry opens a detail page that includes a tutorial video link and a brief AI-generated introduction.
 
